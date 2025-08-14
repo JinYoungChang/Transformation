@@ -1,0 +1,50 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+canvas {
+    border: 1px solid black;
+    background-color: #f0f0f0;
+}
+
+form {
+    line-height: 0.8;
+}
+
+#controls {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#coordinates {
+    display: table;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#output,
+#valid {
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 420px;
+}
+
+footer {
+    position: fixed;
+    left: 20px;
+    bottom: 60px;
+    height: 30px;
+    width: 100%;
+}
+
+input {
+    width: 50px;
+}
+
+#slopeIntercept {
+    width: 110px;
+}

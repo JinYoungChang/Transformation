@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Transformations</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>Rigid Transformations</h1>
+    <table>
+        <tr>
+            <td><canvas id="gridCanvas" width="420" height="420"></canvas></td>
+            <td>
+                <div id="controls">
+                    <button id="reflectYAxis">Reflection about Y-Axis</button>
+                    <button id="reflectXAxis">Reflection about X-Axis</button>
+                    <button id="rotateCCWButton">Rotate 90° CCW</button>
+                    <button id="rotateCWButton">Rotate 90° CW</button>
+                    <button id="rotate180Button">Rotate 180°</button>
+                    <form id="translation">
+                        <p>Translation</p>
+                        x: <input type="text" name="xMove" value="0" />
+                        <br />
+                        y: <input type="text" name="yMove" value="0" />
+                        <button id="translate">Translate</button>
+                        <br />
+                    </form>
+                    <form id="centerOfRotation">
+                        <p>Center of Rotation</p>
+                        x: <input type="text" name="xCoord" value="0" /><br />
+                        y: <input type="text" name="yCoord" value="0" /><br />
+                    </form>
+                    <form id="lineOfReflection">
+                        <p>Line of Reflection</p>
+                        Equation
+                        <input
+                            id="slopeIntercept"
+                            type="text"
+                            name="lineOfReflection"
+                            value="y = 1 * x + 0"
+                        /><br />
+                    </form>
+                    <button id="reflection">Reflection across line</button>
+                    <button id="undo">Remove Last Point</button>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td><p id="output">Coordinates: None</p></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+
+    <footer id="footer">
+        <hr />
+        <p>
+            Author: Jin Young Chang<br />
+            chang_j@auhsd.us<br />
+            ©: 2025
+        </p>
+    </footer>
+</body>
+</html>
